@@ -1,0 +1,8 @@
+{
+    "sql_db_host": "localhost",
+    "sql_db_user": "geniushub_comunidade",
+    "sql_db_pass": "G3n15sh5b@dev",
+    "sql_db_name": "geniushub_comunidade",
+    "site_url": "https://comunidade.geniushub.dev",
+    "purchase_code": "123456789"
+}
